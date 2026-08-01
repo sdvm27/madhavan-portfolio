@@ -10,6 +10,10 @@ export function Hero() {
         <h1 className="mt-3 text-4xl font-semibold tracking-tight text-foreground md:text-5xl">
           {site.name}
         </h1>
+        <p className="mt-3 rounded-md border border-border bg-background px-3 py-2 text-sm leading-relaxed text-foreground">
+          <span className="font-medium text-accent">Based in {site.location}.</span>{" "}
+          {site.workAuthorization}.
+        </p>
         <p className="mt-6 max-w-prose text-lg leading-relaxed text-muted">
           {about}
         </p>

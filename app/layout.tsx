@@ -31,7 +31,13 @@ export const metadata: Metadata = {
     description:
       "Master of Science in Business Informatics student; experience in aviation training software and NLP at Boeing India.",
     type: "website",
-    locale: "en_IN",
+    locale: "en_DE",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Madhavan Shah | Software Engineer",
+    description:
+      "Master of Science in Business Informatics at the University of Mannheim.",
   },
   robots: {
     index: true,

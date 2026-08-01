@@ -2,6 +2,9 @@ export const site = {
   name: "Madhavan Shah",
   email: "madhavan.a.shah@gmail.com",
   role: "Master of Science in Business Informatics · University of Mannheim",
+  location: "Mannheim, Germany",
+  workAuthorization:
+    "German student visa; residence permit expected soon",
   cvPath: "/Madhavan_AshishShah_CV.pdf",
   cvFileName: "Madhavan_AshishShah_CV.pdf",
   github: "https://github.com/sdvm27",
